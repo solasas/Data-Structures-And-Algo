@@ -1,4 +1,4 @@
-package Trees;
+package org.sashank.Trees;
 class Node{
     int data;
     Node left;
